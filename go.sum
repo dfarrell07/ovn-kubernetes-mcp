@@ -303,8 +303,8 @@ github.com/openshift/api v0.0.0-20260714141955-8bc26b0fcc2d h1:wu0NFMDd8ZZOIOCTf
 github.com/openshift/api v0.0.0-20260714141955-8bc26b0fcc2d/go.mod h1:7WJ3IPaK6nmWT8bDcaNooHqd0H5WepjVqV/10VlkMEM=
 github.com/openshift/client-go v0.0.0-20260703082747-24d059aea27a h1:RfmstmmWz5/23/Tt8gBipICzC1VHQLgGBeQUQ1aWoUA=
 github.com/openshift/client-go v0.0.0-20260703082747-24d059aea27a/go.mod h1:fNuXvm6bMJff2AxiRb9CR5L3a9CLzVgcoSmHZ3l7FgU=
-github.com/ovn-kubernetes/ovn-kubernetes/go-controller v0.0.0-20260505052050-5c8b26380354 h1:RxkqG4rHnV9SdU/0BvDoxL++jFIuu3d9UNAJuQZPYpk=
-github.com/ovn-kubernetes/ovn-kubernetes/go-controller v0.0.0-20260505052050-5c8b26380354/go.mod h1:yhuGBmFBJQwFeWSQKzdDKWM69EvC9vf+Ps5fHRg0nTE=
+github.com/ovn-kubernetes/ovn-kubernetes/go-controller v0.0.0-20260714162725-921979a700d4 h1:TJHnnhFoHdrZdzwPXQGqRLaPwbUzzwaQC5cibjLdN6k=
+github.com/ovn-kubernetes/ovn-kubernetes/go-controller v0.0.0-20260714162725-921979a700d4/go.mod h1:wo6ufoQGE10LFZu5O2flTpYQJdRwidjAAEyv4PXUIck=
 github.com/peterbourgon/diskv v2.0.1+incompatible h1:UBdAOUP5p4RWqPBg048CAvpKN+vxiaj6gdUUzhl4XmI=
 github.com/peterbourgon/diskv v2.0.1+incompatible/go.mod h1:uqqh8zWWbv1HBMNONnaR/tNboyR3/BZd58JJSHlUSCU=
 github.com/pkg/errors v0.9.1/go.mod h1:bwawxfHBFNV+L2hUp1rHADufV3IMtnDRdf1r5NINEl0=
