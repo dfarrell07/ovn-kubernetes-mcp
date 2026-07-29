@@ -1,0 +1,24 @@
+version: "2"
+
+linters:
+  enable:
+    - errcheck
+    - govet
+    - ineffassign
+    - unused
+    - staticcheck
+  settings:
+    errcheck:
+      exclude-functions:
+        - (*os.File).Close
+        - (*compress/gzip.Reader).Close
+        - (*compress/gzip.Writer).Close
+        - (*bytes.Buffer).Write
+        - (*bytes.Buffer).WriteString
+        - (io.Writer).Write
+        - os.Remove
+    staticcheck:
+      checks:
+        - "all"
+        - "-QF1008"
+        - "-ST1000"
