@@ -51,12 +51,12 @@ func searchPodLogs(sosreportPath, pattern, podFilter string, maxResults int) (st
 			}
 
 			if len(matches) > 0 {
-				result.WriteString(fmt.Sprintf("\n=== %s ===\n", logPath))
+				fmt.Fprintf(&result, "\n=== %s ===\n", logPath)
 				result.WriteString(matches)
 				totalMatches += len(strings.Split(matches, "\n"))
 
 				if totalMatches >= maxResults {
-					result.WriteString(fmt.Sprintf("\n... (search truncated at %d results)\n", maxResults))
+					fmt.Fprintf(&result, "\n... (search truncated at %d results)\n", maxResults)
 					return result.String(), nil
 				}
 			}

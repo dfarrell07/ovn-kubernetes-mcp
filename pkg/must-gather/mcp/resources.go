@@ -19,7 +19,7 @@ func (s *MustGatherMCPServer) GetResource(ctx context.Context, req *mcp.CallTool
 	if in.Name == "" {
 		err = errors.Join(err, errors.New("name is required"))
 	}
-	if errOutputParams := in.OutputParams.ValidateOutputParams(); errOutputParams != nil {
+	if errOutputParams := in.ValidateOutputParams(); errOutputParams != nil {
 		err = errors.Join(err, errOutputParams)
 	}
 	if err != nil {
@@ -41,7 +41,7 @@ func (s *MustGatherMCPServer) ListResources(ctx context.Context, req *mcp.CallTo
 	if in.Kind == "" {
 		err = errors.New("kind is required")
 	}
-	if errOutputParams := in.OutputParams.ValidateOutputParams(); errOutputParams != nil {
+	if errOutputParams := in.ValidateOutputParams(); errOutputParams != nil {
 		err = errors.Join(err, errOutputParams)
 	}
 	if err != nil {

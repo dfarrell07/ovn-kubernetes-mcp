@@ -101,7 +101,7 @@ var _ = Describe("Kubernetes Tools", func() {
 			By("Checking the data of the secret")
 			getResult := utils.UnmarshalCallToolResult[types.GetResourceResult](output)
 
-			fetchedJsonData := getResult.Resource.FormattedOutput.Data
+			fetchedJsonData := getResult.Resource.Data
 			var fetchedSecret corev1.Secret
 			err = json.Unmarshal([]byte(fetchedJsonData), &fetchedSecret)
 			Expect(err).NotTo(HaveOccurred())

@@ -21,7 +21,7 @@ func (s *MustGatherMCPServer) GetPodLogs(ctx context.Context, req *mcp.CallToolR
 	}
 
 	// Match the pattern to the logs
-	lines, err := in.PatternParams.ExecuteWithMatch(func() ([]string, error) {
+	lines, err := in.ExecuteWithMatch(func() ([]string, error) {
 		// Get the logs from the omc command
 		output, err := s.omcClient.GetPodLogs(ctx, in.MustGatherPath, in.Namespace, in.Name, in.Container, in.Previous, in.Rotated)
 		if err != nil {
@@ -35,7 +35,7 @@ func (s *MustGatherMCPServer) GetPodLogs(ctx context.Context, req *mcp.CallToolR
 	}
 
 	// Apply the head and tail parameters to the logs
-	lines = in.HeadTailParams.Apply(lines, defaultMaxLines)
+	lines = in.Apply(lines, defaultMaxLines)
 
 	return nil, types.GetPodLogsResult{Logs: lines}, nil
 }
