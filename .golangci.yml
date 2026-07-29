@@ -1,0 +1,11 @@
+version: "2"
+linters:
+  default: standard
+  settings:
+    errcheck:
+      exclude-functions:
+        - (*os.File).Close
+        - (*compress/gzip.Reader).Close
+        - (*bytes.Buffer).Write
+        - (*bytes.Buffer).WriteString
+        - os.Remove
