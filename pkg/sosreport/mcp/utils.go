@@ -60,7 +60,7 @@ func readWithLimit(reader io.Reader, pattern *regexp.Regexp, maxLines int) (stri
 		}
 
 		if maxLines > 0 && lineCount >= maxLines {
-			result.WriteString(fmt.Sprintf("\n... (output truncated at %d lines)\n", maxLines))
+			fmt.Fprintf(&result, "\n... (output truncated at %d lines)\n", maxLines)
 			break
 		}
 
