@@ -16,6 +16,6 @@ mkdir -p ${HOME}/.cache/golangci-lint
 $1 run --security-opt label=disable --rm \
   -v  "${HOME}"/.cache/golangci-lint:/cache -e GOLANGCI_LINT_CACHE=/cache \
   -v "$(pwd)":/app -w /app -e GO111MODULE=on docker.io/golangci/golangci-lint:"${VERSION}" \
-	golangci-lint run --verbose --print-resources-usage \
+	golangci-lint run --verbose \
 	--modules-download-mode=vendor --timeout=15m0s ${extra_flags} && \
 	echo "lint OK!"
