@@ -1,0 +1,18 @@
+version: "2"
+
+linters:
+  default: standard
+  exclusions:
+    rules:
+      - linters: [errcheck]
+        text: "Error return value of .+\\.Close"
+      - linters: [errcheck]
+        text: "Error return value of `os\\.Remove`"
+      - linters: [errcheck]
+        text: "Error return value of `(stdout|stderr)\\.Write`"
+      - linters: [staticcheck]
+        text: "QF1008:"
+      - linters: [staticcheck]
+        text: "QF1012:"
+      - linters: [staticcheck]
+        text: "ST1001:"
