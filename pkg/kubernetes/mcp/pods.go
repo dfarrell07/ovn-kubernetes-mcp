@@ -14,7 +14,7 @@ const defaultMaxLines = 100
 func (s *MCPServer) GetPodLogs(ctx context.Context, req *mcp.CallToolRequest, in types.GetPodLogsParams) (*mcp.CallToolResult, types.GetPodLogsResult, error) {
 
 	// Match the pattern to the logs
-	lines, err := in.PatternParams.ExecuteWithMatch(func() ([]string, error) {
+	lines, err := in.ExecuteWithMatch(func() ([]string, error) {
 		lines, err := s.clientSet.GetPodLogs(ctx, in.Namespace, in.Name, in.Container, in.Previous)
 		if err != nil {
 			return nil, err
@@ -27,7 +27,7 @@ func (s *MCPServer) GetPodLogs(ctx context.Context, req *mcp.CallToolRequest, in
 	}
 
 	// Apply the head and tail parameters to the logs
-	lines = in.HeadTailParams.Apply(lines, defaultMaxLines)
+	lines = in.Apply(lines, defaultMaxLines)
 
 	return nil, types.GetPodLogsResult{Logs: lines}, nil
 }
