@@ -148,7 +148,7 @@ undeploy-kind-ovnk:
 NVM_VERSION := 0.40.3
 NODE_VERSION := 22.20.0
 NPM_VERSION := 11.6.1
-GINKGO_VERSION := v2.26.0
+GINKGO_VERSION := v2.27.2
 MCP_MODE ?= live-cluster
 
 .PHONY: run-e2e
