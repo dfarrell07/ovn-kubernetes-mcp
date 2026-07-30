@@ -8,9 +8,9 @@ linters:
         - (*compress/gzip.Reader).Close
         - os.Remove
         - (io.Writer).Write
-issues:
-  exclude-rules:
-    - path: _test\.go
-      linters:
-        - staticcheck
-      text: "ST1001"
+  exclusions:
+    rules:
+      - path: (_test\.go|test/)
+        text: "ST1001"
+        linters:
+          - staticcheck
