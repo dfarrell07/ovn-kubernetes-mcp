@@ -1,0 +1,14 @@
+linters:
+  default: standard
+
+linters-settings:
+  errcheck:
+    exclude-functions:
+      - (*os.File).Close
+      - (*compress/gzip.Reader).Close
+      - io.Closer.Close
+      - (io.Closer).Close
+      - os.Remove
+      - (*bytes.Buffer).Write
+      - (*bytes.Buffer).WriteString
+      - (io.Writer).Write
