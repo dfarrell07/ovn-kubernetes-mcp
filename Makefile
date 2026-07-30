@@ -27,9 +27,9 @@ build:
 IMAGE ?= localhost/ovnk-mcp-server:dev
 export IMAGE
 GOLANG_IMAGE ?= quay.io/projectquay/golang
-GOLANG_VERSION ?= 1.24
+GOLANG_VERSION ?= 1.25
 KUSTOMIZE_VERSION ?= v5.8.1
-K8S_VERSION ?= v1.34.1
+K8S_VERSION ?= v1.35.3
 
 .PHONY: build-image
 build-image:
