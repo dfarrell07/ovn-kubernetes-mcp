@@ -6,7 +6,7 @@ import (
 	"path/filepath"
 	"runtime"
 
-	. "github.com/onsi/gomega"
+	. "github.com/onsi/gomega" //nolint:staticcheck // dot import is idiomatic for gomega in test utils
 
 	"github.com/modelcontextprotocol/go-sdk/mcp"
 )
